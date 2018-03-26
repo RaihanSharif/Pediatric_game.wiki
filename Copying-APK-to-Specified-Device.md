@@ -1,1 +1,1 @@
-Once you've Successfully built the file, you can copy the file into the Tablet or phone you wish to install the file in
+Once you've Successfully built the game, you can copy the built file into the **tablet** or **phone** you wish to install the game in and just run it directly from there.
