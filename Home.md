@@ -8,5 +8,4 @@ The build can be broken down into five steps:
 1. [Cloning The Repository](https://github.com/RaihanSharif/Pediatric_game/wiki/Clone-The-Repository)
 2. [Opening Project in Unity](https://github.com/RaihanSharif/Pediatric_game/wiki/Opening-Project-in-Unity)
 3. [Building The Game](https://github.com/RaihanSharif/Pediatric_game/wiki/Building-Game)
-4. [Copying APK to Specified Device](https://github.com/RaihanSharif/Pediatric_game/wiki/Copying-APK-to-Specified-Device)
-5. [Installing and Runing the Application]()
+4. [Copying Built File to Specified Device and Installing it](https://github.com/RaihanSharif/Pediatric_game/wiki/Copying-APK-to-Specified-Device)
