@@ -2,7 +2,7 @@
 
 You Probably already know what this application is about. Now i'll Walk you through on how to Install and build the application on your personal computer.
 
-The build can be broken down into a few steps:
+The build can be broken down into five steps:
 1. [Cloning The Repository]()
 2. [Opening Project in Unity]()
 3. [Building Game]()
