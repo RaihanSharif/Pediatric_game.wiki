@@ -1,0 +1,1 @@
+Once you've Successfully built the file, you can copy the file into the Tablet or phone you wish to install the file in
