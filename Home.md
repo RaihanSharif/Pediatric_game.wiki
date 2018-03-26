@@ -2,7 +2,7 @@
 
 ![alt text](https://github.com/RaihanSharif/Pediatric_game/raw/MarkDownEditV2/DocumentationAssets/ComputerIcon.png) <br>
 
-You Probably already know what this application is about. Now I'll walk you through on how to install and build the application on your personal computer. 
+You probably already know what this application is about. Now I'll walk you through on how to install and build the application on your personal computer. 
 
 The build can be broken down into four steps:
 1. [Cloning The Repository](https://github.com/RaihanSharif/Pediatric_game/wiki/Cloning-The-Repository)
