@@ -4,6 +4,6 @@ The next step is actually building the game. ![alt text](https://github.com/Raih
 ![alt text](https://github.com/RaihanSharif/Pediatric_game/raw/MarkDownEditV2/DocumentationAssets/BuildSettingsOpen.PNG)
 <br>
 <br>
-You can build to any of the platforms given in the above image but the application is best suitable for android or IOS. We will be mostly talking about deployment to android.
+You can build to any of the platforms given in the above image but the application is best suitable for Android or iOS. We will be mostly talking about deployment to Android.
 - For **Android** build you will need to have the [Android SDK](https://developer.android.com/studio/index.html) installed in your laptop.
-- For **IOS** build you need to have XCODE installed.
+- For **iOS** build you need to have Xcode installed.
