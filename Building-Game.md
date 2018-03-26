@@ -6,4 +6,4 @@ The next Steps actually building the game. In order to build the application, yo
 <br>
 you can build to any of the platforms given but the application is best suitable for android or IOS.
 - For **Android** build you will need to have the [Android SDK](https://developer.android.com/studio/index.html) installed in your laptop.
-- For **IOS** build you don't have any specific requirements.
+- For **IOS** build you need to have XCODE.
