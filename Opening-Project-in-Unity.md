@@ -1,1 +1,1 @@
-something
+Once you've cloned the repository, you can open the version of Unity that you have and locate the file and open it. 
