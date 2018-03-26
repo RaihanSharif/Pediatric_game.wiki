@@ -4,7 +4,7 @@
 
 You Probably already know what this application is about. Now i'll walk you through on how to Install and build the application on your personal computer. 
 
-The build can be broken down into five steps:
+The build can be broken down into four steps:
 1. [Cloning The Repository](https://github.com/RaihanSharif/Pediatric_game/wiki/Clone-The-Repository)
 2. [Opening Project in Unity](https://github.com/RaihanSharif/Pediatric_game/wiki/Opening-Project-in-Unity)
 3. [Building The Game](https://github.com/RaihanSharif/Pediatric_game/wiki/Building-Game)
