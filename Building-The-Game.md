@@ -1,4 +1,4 @@
-The next Steps actually building the game. In order to build the application, you will have to go into `File` and then into `Build Settings`. The following window will appear:
+The next Steps actually building the game. ![alt text](https://github.com/RaihanSharif/Pediatric_game/raw/MarkDownEditV2/DocumentationAssets/Hammer.png) <br> In order to build the application, you will have to go into `File` and then into `Build Settings`. The following window will appear:
 <br>
 <br>
 ![alt text](https://github.com/RaihanSharif/Pediatric_game/raw/MarkDownEditV2/DocumentationAssets/BuildSettingsOpen.PNG)
