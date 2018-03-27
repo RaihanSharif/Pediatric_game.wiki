@@ -8,4 +8,4 @@ You can build to any of the platforms given in the above image but the applicati
 - For **Android** build you will need to have the [Android SDK](https://developer.android.com/studio/index.html) installed in your laptop.
 - For **iOS** build you need to have Xcode installed.
 <br>
-[Click here to learn how to Install the build file in your phone](https://github.com/RaihanSharif/Pediatric_game/wiki/Copying-APK-to-Specified-Device)
+[something]()
