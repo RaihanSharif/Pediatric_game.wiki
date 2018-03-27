@@ -7,4 +7,4 @@ The next step is actually building the game. ![alt text](https://github.com/Raih
 You can build to any of the platforms given in the above image but the application is best suitable for Android or iOS. We will be mostly talking about deployment to Android.
 - For **Android** build you will need to have the [Android SDK](https://developer.android.com/studio/index.html) installed in your laptop.
 - For **iOS** build you need to have Xcode installed.
-[opening the project in Unity](https://github.com/RaihanSharif/Pediatric_game/wiki/Opening-Project-in-Unity)
+[opening the project in Unity](https://github.com/RaihanSharif/Pediatric_game/wiki/Copying-APK-to-Specified-Device)
